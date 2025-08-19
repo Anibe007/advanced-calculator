@@ -1,0 +1,170 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #1a083d;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /*height: 100vh;*/
+  margin: 0;
+  padding: 0;
+  color: #000;
+}
+
+.calculator {
+  background-color: #2a1464;
+  padding: 20px;
+  border-radius: 12px;
+  width: 320px;
+}
+
+.calc-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.logo {
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+.theme-switch {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: space-between;
+}
+
+.theme-switch span {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.toggle span {
+  display: ;
+}
+
+.theme-switch .toggle {
+  display: flex;
+  align-items: center;
+  background: #e7e8eb;
+  border-radius: 20px;
+  padding: 5px 10px;
+  position: relative;
+  gap: 6px;
+}
+
+.toggle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  width: fit-content;
+
+}
+
+.theme-switch .circle {
+  width: 12px;
+  height: 15px;
+  background: transparent;
+  border-radius: 50%;
+  /*position: absolute;*/
+  top: 5px;
+  right: 17px;
+}
+
+.theme-switch .circle.active {
+  background: #00dddd;
+}
+
+.theme-switch-num {
+  display: flex;
+  position: absolute;
+  bottom: 105%;
+  left: 0;
+  justify-content: space-between;
+  gap: 14px;
+  margin-left: 8px;
+}
+
+.theme-switch-num a span {
+  color: #ffc919;
+}
+
+a span {
+  text-decoration: none;
+}
+
+/* Display */
+.display {
+  background: #3a1e75;
+  color: #ffc919;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.display input {
+  width: 100%;
+  font-size: 1.8em;
+  text-align: right;
+  border: none;
+  background: transparent;
+  color: #ffc919;
+  outline: none;
+}
+
+/* Buttons */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  background: #462e8c;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+button {
+  padding: 15px;
+  font-size: 1.2em;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  background: #6c43bf;
+  color: #ffe930;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #;
+}
+
+button.del,
+button.reset {
+  background: #6c43bf;
+  color: white;
+}
+
+button.del:hover,
+button.reset:hover {
+  background: #4a95b3;
+}
+
+button.equal {
+  background: #00dddd;
+  color: 1a1a1a;
+  grid-column: span 1;
+}
+
+button.equal:hover {
+  background: #c0392b;
+}
+
+button.reset {
+  grid-column: span 2;
+}
+
+button.equal {  grid-column: span 2;
